@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { EditProductForm } from "./EditProductForm";
+import { EditProductForm } from "../pages/EditProductForm";
 import { StoreItem } from "./StoreItem";
 
 type Product = {

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Col, Row } from "react-bootstrap";
 import { StoreItem, Game } from "../components/StoreItem";
-import { EditProductForm } from "../components/EditProductForm";
+import { EditProductForm } from "./EditProductForm";
 import { getGames, updateGame, deleteGame } from "../api/GameService";
 import { useAuth } from "../context/AuthContext";
 
