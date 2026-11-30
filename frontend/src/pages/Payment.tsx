@@ -24,7 +24,7 @@ type Order = {
   items: OrderItem[];
 };
 
-export default function PaymentPage() {
+export default function Payment() {
   const { cartItems, clearCart } = useShoppingCart();
   const { userId } = useAuth();
   const navigate = useNavigate();
