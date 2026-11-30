@@ -4,10 +4,10 @@ import { Store } from "./pages/Store";
 import { About } from "./pages/About";
 import { Navbar } from "./components/Navbar";
 import { ShoppingCartProvider } from "./context/ShoppingCartContext";
-import PaymentPage from "./pages/PaymentPage";
-import { LoginForm } from "./components/LoginForm";
-import { RegisterForm } from "./components/RegisterForm";
-import { AddGameForm } from "./components/AddGameForm";
+import Payment from "./pages/Payment";
+import { LoginForm } from "./pages/LoginForm";
+import { RegisterForm } from "./pages/RegisterForm";
+import { AddGameForm } from "./pages/AddGameForm";
 import { useAuth } from "./context/AuthContext";
 import { useState, useEffect } from "react";
 import { getGames } from "./api/GameService";
@@ -46,7 +46,7 @@ function App() {
                         path="/payment"
                         element={
                             isLoggedIn ? (
-                                <PaymentPage />
+                                <Payment />
                             ) : (
                                 <Navigate to="/login" state={{ from: "/payment" }} replace />
                             )
