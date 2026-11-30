@@ -94,11 +94,15 @@ docker compose version
 - [Docker Compose](https://docs.docker.com/compose/install/)
 
 ### Starting the Database
-While in the database directory, use Docker Compose to start the PostgreSQL database container:
-
+Before running the database for the first time, create your local environment configuration file from the template by running the following commands:
 ```bash
 cd database
 
+cp .env.example .env
+```
+Open the newly created .env file and adjust the database credentials to match your local setup. Then, start the PostgreSQL container using Docker Compose:
+
+```bash
 docker compose up -d
 ```
 To check if database is running you can use the following command:
